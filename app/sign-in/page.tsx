@@ -1,8 +1,9 @@
 "use client";
-import BrandLogo from "@/components/BrandLogo";
 
 import { FormEvent, useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
+import AuthShell from "@/components/AuthShell";
+import SocialButtons from "@/components/SocialButtons";
 import { createClient } from "@/lib/supabase/client";
 
 // Only allow going to a page inside our own site.
@@ -27,9 +28,7 @@ export default function SignInPage() {
     const error = new URLSearchParams(window.location.search).get("error");
 
     if (error === "link") {
-      setMessage(
-        "That link is invalid or has expired. Please request a new one."
-      );
+      setMessage("We could not complete that sign-in. Please try again.");
     }
   }, []);
 
@@ -71,93 +70,82 @@ export default function SignInPage() {
     router.refresh();
   }
 
+  const inputClass =
+    "w-full rounded-xl border border-gray-200 px-4 py-3.5 text-sm outline-none transition focus:border-black";
+
   return (
-    <main className="flex min-h-screen items-center justify-center bg-[#f3f3f3] px-6 py-12">
-      <div className="w-full max-w-md rounded-3xl bg-white p-8 shadow-sm md:p-10">
-        {/* Logo */}
-        <div>
-          <BrandLogo />
-        </div>
-
-        {/* Heading */}
-        <div className="mt-8">
-          <h1 className="text-3xl font-bold tracking-tight">Welcome back</h1>
-
-          <p className="mt-2 text-sm leading-6 text-gray-500">
-            Sign in to manage your orders, profile and store.
-          </p>
-        </div>
-
-        {/* Form */}
-        <form onSubmit={handleSignIn} className="mt-8 space-y-5">
-          <div>
-            <label htmlFor="email" className="mb-2 block text-sm font-medium">
-              Email address
-            </label>
-
-            <input
-              id="email"
-              type="email"
-              required
-              autoComplete="email"
-              value={email}
-              onChange={(event) => setEmail(event.target.value)}
-              placeholder="you@example.com"
-              className="w-full rounded-xl border border-gray-200 px-4 py-3.5 text-sm outline-none transition focus:border-black"
-            />
-          </div>
-
-          <div>
-            <div className="mb-2 flex items-center justify-between">
-              <label htmlFor="password" className="block text-sm font-medium">
-                Password
-              </label>
-
-              <a
-                href="/forgot-password"
-                className="text-xs font-medium text-gray-500 underline underline-offset-4 hover:text-black"
-              >
-                Forgot password?
-              </a>
-            </div>
-
-            <input
-              id="password"
-              type="password"
-              required
-              autoComplete="current-password"
-              value={password}
-              onChange={(event) => setPassword(event.target.value)}
-              placeholder="Your password"
-              className="w-full rounded-xl border border-gray-200 px-4 py-3.5 text-sm outline-none transition focus:border-black"
-            />
-          </div>
-
-          <button
-            type="submit"
-            disabled={loading}
-            className="w-full rounded-full bg-black py-4 text-sm font-semibold text-white transition hover:bg-gray-800 disabled:cursor-not-allowed disabled:opacity-60"
-          >
-            {loading ? "Signing in..." : "Sign in"}
-          </button>
-        </form>
-
-        {message && (
-          <div className="mt-5 rounded-xl bg-[#f3f3f3] p-4 text-sm text-gray-600">
-            {message}
-          </div>
-        )}
-
-        <p className="mt-8 text-center text-sm text-gray-500">
-          New to Spurax?{" "}
-          <a
-            href="/sign-up"
-            className="font-semibold text-black underline underline-offset-4"
-          >
-            Create one
-          </a>
+    <AuthShell>
+      <div className="mt-8">
+        <h1 className="text-3xl font-bold tracking-tight">Welcome back</h1>
+        <p className="mt-2 text-sm leading-6 text-gray-500">
+          Sign in to manage your orders, profile and store.
         </p>
       </div>
-    </main>
+
+      <SocialButtons getNext={getNextPath} />
+
+      <form onSubmit={handleSignIn} className="mt-6 space-y-5">
+        <div>
+          <label htmlFor="email" className="mb-2 block text-sm font-medium">
+            Email address
+          </label>
+          <input
+            id="email"
+            type="email"
+            required
+            autoComplete="email"
+            value={email}
+            onChange={(event) => setEmail(event.target.value)}
+            placeholder="you@example.com"
+            className={inputClass}
+          />
+        </div>
+
+        <div>
+          <div className="mb-2 flex items-center justify-between">
+            <label htmlFor="password" className="block text-sm font-medium">
+              Password
+            </label>
+            <a
+              href="/forgot-password"
+              className="text-xs font-medium text-gray-500 underline underline-offset-4 hover:text-black"
+            >
+              Forgot password?
+            </a>
+          </div>
+          <input
+            id="password"
+            type="password"
+            required
+            autoComplete="current-password"
+            value={password}
+            onChange={(event) => setPassword(event.target.value)}
+            placeholder="Your password"
+            className={inputClass}
+          />
+        </div>
+
+        <button
+          type="submit"
+          disabled={loading}
+          className="w-full rounded-full bg-black py-4 text-sm font-semibold text-white transition hover:bg-gray-800 disabled:cursor-not-allowed disabled:opacity-60"
+        >
+          {loading ? "Signing in..." : "Sign in"}
+        </button>
+      </form>
+
+      {message && (
+        <div className="mt-5 rounded-xl bg-[#f3f3f3] p-4 text-sm text-gray-600">
+          {message}
+        </div>
+      )}
+
+      <p className="mt-8 text-center text-sm text-gray-500">
+        New to Spurax?{" "}
+        <a href="/sign-up" className="font-semibold text-black underline underline-offset-4">
+          Create one
+        </a>
+      </p>
+    </AuthShell>
   );
 }
