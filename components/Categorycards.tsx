@@ -1,8 +1,23 @@
 import Link from "next/link";
 import { CATEGORIES, categoryHref } from "@/lib/categories";
 
-const lighting =
-  "radial-gradient(circle at 20% 0%, #5a5a5a 0%, #222222 45%, #0d0d0d 100%)";
+const images: Record<string, string> = {
+  "Women's Clothes": "women",
+  "Men's Clothes": "men",
+  "Shoes": "shoes",
+  "Bags": "bags",
+  "Accessories": "accessories",
+  "Beauty & Skincare": "beauty",
+  "Kids & Baby": "kids",
+  "Phones & Gadgets": "phones",
+  "Electronics": "electronics",
+  "Home & Living": "home",
+  "Food & Groceries": "food",
+  "Health & Wellness": "health",
+  "Sports & Fitness": "sports",
+  "Books & Stationery": "books",
+  "Other": "other",
+};
 
 export default function CategoryCards({
   counts,
@@ -10,7 +25,7 @@ export default function CategoryCards({
   counts: Map<string, number>;
 }) {
   return (
-    <div className="mt-4 flex gap-3 overflow-x-auto pb-2 [scrollbar-width:none] lg:grid lg:grid-cols-5">
+    <div className="mt-4 flex gap-3 overflow-x-auto pb-2 [scrollbar-width:none]">
       {CATEGORIES.map((category) => {
         const count = counts.get(category.name) || 0;
 
@@ -18,25 +33,26 @@ export default function CategoryCards({
           <Link
             key={category.name}
             href={categoryHref(category.name)}
-            style={{ backgroundImage: lighting }}
-            className="group relative flex h-44 w-36 shrink-0 flex-col justify-end overflow-hidden rounded-2xl border border-white/10 p-4 text-white transition hover:-translate-y-1 hover:shadow-xl lg:w-auto"
+            className="group relative flex h-28 w-24 shrink-0 flex-col items-center justify-end overflow-hidden rounded-2xl bg-[#2a2a2a] p-2 text-center text-white sm:h-32 sm:w-28"
           >
             <span
               aria-hidden="true"
-              className="absolute -right-3 top-2 text-8xl opacity-40 grayscale transition duration-500 group-hover:scale-110 group-hover:opacity-80 group-hover:grayscale-0"
-            >
-              {category.emoji}
-            </span>
+              style={{
+                backgroundImage: `url(/categories/${images[category.name]}.jpg)`,
+              }}
+              className="absolute inset-0 bg-cover bg-center transition duration-500 group-hover:scale-110"
+            />
+            <span aria-hidden="true" className="absolute inset-0 bg-black/45" />
 
-            <span className="relative text-sm font-semibold leading-tight">
+            <span className="relative text-xs font-semibold leading-tight">
               {category.name}
             </span>
 
-            <span className="relative mt-1 text-[11px] text-white/60">
-              {count > 0
-                ? `${count} item${count === 1 ? "" : "s"}`
-                : "Explore"}
-            </span>
+            {count > 0 && (
+              <span className="relative text-[10px] text-white/70">
+                {count} item{count === 1 ? "" : "s"}
+              </span>
+            )}
           </Link>
         );
       })}
