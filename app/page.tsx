@@ -9,6 +9,7 @@ import AdminButton from "@/components/AdminButton";
 import { useSiteSettings } from "@/lib/site-settings";
 import { CATEGORIES, categoryHref } from "@/lib/categories";
 import NewsletterForm from "@/components/NewsletterForm";
+import CategoryCards from "@/components/Categorycards";
 
 type Product = {
   id: string;
@@ -308,31 +309,7 @@ export default function Home() {
           </Link>
         </div>
 
-        <div className="mt-4 flex gap-3 overflow-x-auto pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-          {CATEGORIES.map((category) => {
-            const count = counts.get(category.name) || 0;
-
-            return (
-              <Link
-                key={category.name}
-                href={categoryHref(category.name)}
-                className="flex w-24 shrink-0 flex-col items-center gap-2 rounded-2xl bg-[#f3f3f3] px-2 py-4 text-center transition hover:bg-black hover:text-white sm:w-28"
-              >
-                <span className="text-2xl">{category.emoji}</span>
-
-                <span className="text-xs font-semibold leading-tight">
-                  {category.name}
-                </span>
-
-                {count > 0 && (
-                  <span className="text-[10px] opacity-60">
-                    {count} item{count === 1 ? "" : "s"}
-                  </span>
-                )}
-              </Link>
-            );
-          })}
-        </div>
+                <CategoryCards counts={counts} />
       </section>
 
       {/* NEW ARRIVALS */}
