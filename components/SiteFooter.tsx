@@ -192,6 +192,7 @@ export default function SiteFooter() {
               <FooterLink href="/terms" label="Terms of Service" />
               <FooterLink href="/privacy" label="Privacy Policy" />
               <FooterLink href="/seller-agreement" label="Seller Agreement" />
+                            <FooterLink href="/data-deletion" label="Delete your data" />
             </ul>
           </div>
         </div>
