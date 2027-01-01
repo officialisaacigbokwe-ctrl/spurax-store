@@ -57,6 +57,11 @@ export default function AdminHomePage() {
   const pending = info.pendingVerifications;
 
   const tiles = [
+        {
+      href: "/admin/partners",
+      title: "Partners",
+      text: "Add, edit or remove partners shown on your sites.",
+    },
     {
       href: "/admin/founding",
       title: "Founding stores",
