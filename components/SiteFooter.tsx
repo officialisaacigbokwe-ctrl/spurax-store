@@ -120,6 +120,9 @@ export default function SiteFooter() {
               Support
             </Link>
 
+                        <Link href="/partners" className="text-sm text-gray-300 hover:text-white">
+              Partners
+            </Link>
             <AdminButton variant="inline" />
           </div>
         </div>
@@ -180,7 +183,7 @@ export default function SiteFooter() {
                 url={links.litmark}
                 label={COMPANY.parentCompany || "Litmark Holdings"}
               />
-              <GroupLink url={links.isaacdev} label="Built by IsaacDev" />
+                            <FooterLink href="/partners" label="Partners" />
               <AdminButton variant="link" />
             </ul>
           </div>
