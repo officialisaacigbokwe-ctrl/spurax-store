@@ -1,0 +1,2277 @@
+database_map
+"{
+    ""columns"": [
+        {
+            ""type"": ""uuid"",
+            ""table"": ""addresses"",
+            ""column"": ""id"",
+            ""default"": ""gen_random_uuid()"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""addresses"",
+            ""column"": ""user_id"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""addresses"",
+            ""column"": ""full_name"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""addresses"",
+            ""column"": ""phone"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""addresses"",
+            ""column"": ""address_line"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""addresses"",
+            ""column"": ""city"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""addresses"",
+            ""column"": ""state"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""addresses"",
+            ""column"": ""country"",
+            ""default"": ""'Nigeria'::text"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""addresses"",
+            ""column"": ""postal_code"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""boolean"",
+            ""table"": ""addresses"",
+            ""column"": ""is_default"",
+            ""default"": ""false"",
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""timestamp with time zone"",
+            ""table"": ""addresses"",
+            ""column"": ""created_at"",
+            ""default"": ""now()"",
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""timestamp with time zone"",
+            ""table"": ""addresses"",
+            ""column"": ""updated_at"",
+            ""default"": ""now()"",
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""admin_emails"",
+            ""column"": ""email"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""articles"",
+            ""column"": ""id"",
+            ""default"": ""gen_random_uuid()"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""articles"",
+            ""column"": ""slug"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""articles"",
+            ""column"": ""title"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""articles"",
+            ""column"": ""excerpt"",
+            ""default"": ""''::text"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""articles"",
+            ""column"": ""body"",
+            ""default"": ""''::text"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""articles"",
+            ""column"": ""cover_url"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""articles"",
+            ""column"": ""category"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""ARRAY"",
+            ""table"": ""articles"",
+            ""column"": ""tags"",
+            ""default"": ""'{}'::text[]"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""articles"",
+            ""column"": ""author_name"",
+            ""default"": ""'Spurax Team'::text"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""articles"",
+            ""column"": ""status"",
+            ""default"": ""'draft'::text"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""timestamp with time zone"",
+            ""table"": ""articles"",
+            ""column"": ""published_at"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""articles"",
+            ""column"": ""created_by"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""timestamp with time zone"",
+            ""table"": ""articles"",
+            ""column"": ""created_at"",
+            ""default"": ""now()"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""timestamp with time zone"",
+            ""table"": ""articles"",
+            ""column"": ""updated_at"",
+            ""default"": ""now()"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""newsletter_subscribers"",
+            ""column"": ""id"",
+            ""default"": ""gen_random_uuid()"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""newsletter_subscribers"",
+            ""column"": ""email"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""newsletter_subscribers"",
+            ""column"": ""token"",
+            ""default"": ""gen_random_uuid()"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""timestamp with time zone"",
+            ""table"": ""newsletter_subscribers"",
+            ""column"": ""created_at"",
+            ""default"": ""now()"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""timestamp with time zone"",
+            ""table"": ""newsletter_subscribers"",
+            ""column"": ""unsubscribed_at"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""order_items"",
+            ""column"": ""id"",
+            ""default"": ""gen_random_uuid()"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""order_items"",
+            ""column"": ""order_id"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""order_items"",
+            ""column"": ""product_id"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""order_items"",
+            ""column"": ""product_name"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""order_items"",
+            ""column"": ""product_image_url"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""integer"",
+            ""table"": ""order_items"",
+            ""column"": ""quantity"",
+            ""default"": ""1"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""numeric"",
+            ""table"": ""order_items"",
+            ""column"": ""unit_price"",
+            ""default"": ""0"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""order_items"",
+            ""column"": ""size"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""order_items"",
+            ""column"": ""color"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""timestamp with time zone"",
+            ""table"": ""order_items"",
+            ""column"": ""created_at"",
+            ""default"": ""now()"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""order_tracking_events"",
+            ""column"": ""id"",
+            ""default"": ""gen_random_uuid()"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""order_tracking_events"",
+            ""column"": ""order_id"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""order_tracking_events"",
+            ""column"": ""store_id"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""order_tracking_events"",
+            ""column"": ""event_type"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""order_tracking_events"",
+            ""column"": ""location"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""order_tracking_events"",
+            ""column"": ""note"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""order_tracking_events"",
+            ""column"": ""created_by"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""timestamp with time zone"",
+            ""table"": ""order_tracking_events"",
+            ""column"": ""created_at"",
+            ""default"": ""now()"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""orders"",
+            ""column"": ""id"",
+            ""default"": ""gen_random_uuid()"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""orders"",
+            ""column"": ""user_id"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""orders"",
+            ""column"": ""store_id"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""orders"",
+            ""column"": ""status"",
+            ""default"": ""'pending'::text"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""orders"",
+            ""column"": ""payment_status"",
+            ""default"": ""'unpaid'::text"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""orders"",
+            ""column"": ""payment_reference"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""numeric"",
+            ""table"": ""orders"",
+            ""column"": ""subtotal"",
+            ""default"": ""0"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""numeric"",
+            ""table"": ""orders"",
+            ""column"": ""shipping_fee"",
+            ""default"": ""0"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""numeric"",
+            ""table"": ""orders"",
+            ""column"": ""total"",
+            ""default"": ""0"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""orders"",
+            ""column"": ""currency"",
+            ""default"": ""'NGN'::text"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""orders"",
+            ""column"": ""customer_name"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""orders"",
+            ""column"": ""customer_email"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""orders"",
+            ""column"": ""customer_phone"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""orders"",
+            ""column"": ""shipping_address"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""orders"",
+            ""column"": ""shipping_city"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""orders"",
+            ""column"": ""shipping_state"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""orders"",
+            ""column"": ""shipping_country"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""timestamp with time zone"",
+            ""table"": ""orders"",
+            ""column"": ""created_at"",
+            ""default"": ""now()"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""timestamp with time zone"",
+            ""table"": ""orders"",
+            ""column"": ""updated_at"",
+            ""default"": ""now()"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""orders"",
+            ""column"": ""carrier"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""orders"",
+            ""column"": ""tracking_number"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""orders"",
+            ""column"": ""shipped_from"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""date"",
+            ""table"": ""orders"",
+            ""column"": ""estimated_delivery"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""timestamp with time zone"",
+            ""table"": ""orders"",
+            ""column"": ""shipped_at"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""timestamp with time zone"",
+            ""table"": ""orders"",
+            ""column"": ""delivered_at"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""partners"",
+            ""column"": ""id"",
+            ""default"": ""gen_random_uuid()"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""partners"",
+            ""column"": ""slug"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""partners"",
+            ""column"": ""name"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""partners"",
+            ""column"": ""role"",
+            ""default"": ""''::text"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""partners"",
+            ""column"": ""summary"",
+            ""default"": ""''::text"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""partners"",
+            ""column"": ""story"",
+            ""default"": ""''::text"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""partners"",
+            ""column"": ""website_url"",
+            ""default"": ""''::text"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""partners"",
+            ""column"": ""logo_url"",
+            ""default"": ""''::text"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""boolean"",
+            ""table"": ""partners"",
+            ""column"": ""show_on_main"",
+            ""default"": ""true"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""boolean"",
+            ""table"": ""partners"",
+            ""column"": ""show_on_marketplace"",
+            ""default"": ""true"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""integer"",
+            ""table"": ""partners"",
+            ""column"": ""sort_order"",
+            ""default"": ""0"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""boolean"",
+            ""table"": ""partners"",
+            ""column"": ""is_published"",
+            ""default"": ""true"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""timestamp with time zone"",
+            ""table"": ""partners"",
+            ""column"": ""created_at"",
+            ""default"": ""now()"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""payments"",
+            ""column"": ""id"",
+            ""default"": ""gen_random_uuid()"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""payments"",
+            ""column"": ""order_id"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""payments"",
+            ""column"": ""provider"",
+            ""default"": ""'paystack'::text"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""payments"",
+            ""column"": ""provider_reference"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""payments"",
+            ""column"": ""provider_transaction_id"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""numeric"",
+            ""table"": ""payments"",
+            ""column"": ""amount"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""payments"",
+            ""column"": ""currency"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""payments"",
+            ""column"": ""status"",
+            ""default"": ""'pending'::text"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""payments"",
+            ""column"": ""channel"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""payments"",
+            ""column"": ""gateway_response"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""timestamp with time zone"",
+            ""table"": ""payments"",
+            ""column"": ""paid_at"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""payments"",
+            ""column"": ""receipt_number"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""payments"",
+            ""column"": ""receipt_url"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""jsonb"",
+            ""table"": ""payments"",
+            ""column"": ""metadata"",
+            ""default"": ""'{}'::jsonb"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""timestamp with time zone"",
+            ""table"": ""payments"",
+            ""column"": ""created_at"",
+            ""default"": ""now()"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""timestamp with time zone"",
+            ""table"": ""payments"",
+            ""column"": ""updated_at"",
+            ""default"": ""now()"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""products"",
+            ""column"": ""id"",
+            ""default"": ""gen_random_uuid()"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""products"",
+            ""column"": ""name"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""products"",
+            ""column"": ""slug"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""products"",
+            ""column"": ""description"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""products"",
+            ""column"": ""category"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""numeric"",
+            ""table"": ""products"",
+            ""column"": ""price"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""products"",
+            ""column"": ""currency"",
+            ""default"": ""'NGN'::text"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""products"",
+            ""column"": ""image_url"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""jsonb"",
+            ""table"": ""products"",
+            ""column"": ""images"",
+            ""default"": ""'[]'::jsonb"",
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""jsonb"",
+            ""table"": ""products"",
+            ""column"": ""sizes"",
+            ""default"": ""'[]'::jsonb"",
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""jsonb"",
+            ""table"": ""products"",
+            ""column"": ""colors"",
+            ""default"": ""'[]'::jsonb"",
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""products"",
+            ""column"": ""source"",
+            ""default"": ""'manual'::text"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""products"",
+            ""column"": ""external_product_id"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""jsonb"",
+            ""table"": ""products"",
+            ""column"": ""external_data"",
+            ""default"": ""'{}'::jsonb"",
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""boolean"",
+            ""table"": ""products"",
+            ""column"": ""is_active"",
+            ""default"": ""true"",
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""boolean"",
+            ""table"": ""products"",
+            ""column"": ""is_featured"",
+            ""default"": ""false"",
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""timestamp with time zone"",
+            ""table"": ""products"",
+            ""column"": ""created_at"",
+            ""default"": ""now()"",
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""timestamp with time zone"",
+            ""table"": ""products"",
+            ""column"": ""updated_at"",
+            ""default"": ""now()"",
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""products"",
+            ""column"": ""store_id"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""integer"",
+            ""table"": ""products"",
+            ""column"": ""stock_quantity"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""profiles"",
+            ""column"": ""id"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""profiles"",
+            ""column"": ""full_name"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""profiles"",
+            ""column"": ""phone"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""profiles"",
+            ""column"": ""avatar_url"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""timestamp with time zone"",
+            ""table"": ""profiles"",
+            ""column"": ""created_at"",
+            ""default"": ""now()"",
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""timestamp with time zone"",
+            ""table"": ""profiles"",
+            ""column"": ""updated_at"",
+            ""default"": ""now()"",
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""seller_agreements"",
+            ""column"": ""user_id"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""seller_agreements"",
+            ""column"": ""version"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""timestamp with time zone"",
+            ""table"": ""seller_agreements"",
+            ""column"": ""accepted_at"",
+            ""default"": ""now()"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""site_settings"",
+            ""column"": ""key"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""jsonb"",
+            ""table"": ""site_settings"",
+            ""column"": ""value"",
+            ""default"": ""'{}'::jsonb"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""timestamp with time zone"",
+            ""table"": ""site_settings"",
+            ""column"": ""updated_at"",
+            ""default"": ""now()"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""store_memberships"",
+            ""column"": ""id"",
+            ""default"": ""gen_random_uuid()"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""store_memberships"",
+            ""column"": ""store_id"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""store_memberships"",
+            ""column"": ""user_id"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""store_memberships"",
+            ""column"": ""role"",
+            ""default"": ""'owner'::text"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""timestamp with time zone"",
+            ""table"": ""store_memberships"",
+            ""column"": ""created_at"",
+            ""default"": ""now()"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""store_payout_accounts"",
+            ""column"": ""store_id"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""store_payout_accounts"",
+            ""column"": ""provider"",
+            ""default"": ""'paystack'::text"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""store_payout_accounts"",
+            ""column"": ""subaccount_code"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""store_payout_accounts"",
+            ""column"": ""bank_code"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""store_payout_accounts"",
+            ""column"": ""bank_name"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""store_payout_accounts"",
+            ""column"": ""account_name"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""store_payout_accounts"",
+            ""column"": ""account_last4"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""timestamp with time zone"",
+            ""table"": ""store_payout_accounts"",
+            ""column"": ""created_at"",
+            ""default"": ""now()"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""timestamp with time zone"",
+            ""table"": ""store_payout_accounts"",
+            ""column"": ""updated_at"",
+            ""default"": ""now()"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""store_verifications"",
+            ""column"": ""id"",
+            ""default"": ""gen_random_uuid()"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""store_verifications"",
+            ""column"": ""store_id"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""store_verifications"",
+            ""column"": ""submitted_by"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""store_verifications"",
+            ""column"": ""status"",
+            ""default"": ""'pending'::text"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""store_verifications"",
+            ""column"": ""id_type"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""store_verifications"",
+            ""column"": ""id_front_path"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""store_verifications"",
+            ""column"": ""id_back_path"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""store_verifications"",
+            ""column"": ""selfie_path"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""store_verifications"",
+            ""column"": ""address_proof_path"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""store_verifications"",
+            ""column"": ""cac_path"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""store_verifications"",
+            ""column"": ""rejection_reason"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""store_verifications"",
+            ""column"": ""reviewed_by"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""timestamp with time zone"",
+            ""table"": ""store_verifications"",
+            ""column"": ""reviewed_at"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""timestamp with time zone"",
+            ""table"": ""store_verifications"",
+            ""column"": ""created_at"",
+            ""default"": ""now()"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""store_verifications"",
+            ""column"": ""id_name"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""store_verifications"",
+            ""column"": ""approved_level"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""stores"",
+            ""column"": ""id"",
+            ""default"": ""gen_random_uuid()"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""stores"",
+            ""column"": ""name"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""stores"",
+            ""column"": ""slug"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""uuid"",
+            ""table"": ""stores"",
+            ""column"": ""owner_id"",
+            ""default"": null,
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""timestamp with time zone"",
+            ""table"": ""stores"",
+            ""column"": ""created_at"",
+            ""default"": ""now()"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""stores"",
+            ""column"": ""description"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""stores"",
+            ""column"": ""logo_url"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""stores"",
+            ""column"": ""banner_url"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""stores"",
+            ""column"": ""address"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""stores"",
+            ""column"": ""city"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""stores"",
+            ""column"": ""state"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""stores"",
+            ""column"": ""country"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""stores"",
+            ""column"": ""postal_code"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""stores"",
+            ""column"": ""contact_email"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""stores"",
+            ""column"": ""contact_phone"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""stores"",
+            ""column"": ""website_url"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""stores"",
+            ""column"": ""instagram_url"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""stores"",
+            ""column"": ""facebook_url"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""stores"",
+            ""column"": ""tiktok_url"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""stores"",
+            ""column"": ""x_url"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""stores"",
+            ""column"": ""youtube_url"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""stores"",
+            ""column"": ""default_currency"",
+            ""default"": ""'NGN'::text"",
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""stores"",
+            ""column"": ""default_language"",
+            ""default"": ""'en'::text"",
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""boolean"",
+            ""table"": ""stores"",
+            ""column"": ""is_active"",
+            ""default"": ""true"",
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""timestamp with time zone"",
+            ""table"": ""stores"",
+            ""column"": ""updated_at"",
+            ""default"": ""now()"",
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""boolean"",
+            ""table"": ""stores"",
+            ""column"": ""payouts_ready"",
+            ""default"": ""false"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""numeric"",
+            ""table"": ""stores"",
+            ""column"": ""delivery_fee"",
+            ""default"": ""0"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""stores"",
+            ""column"": ""delivery_info"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""numeric"",
+            ""table"": ""stores"",
+            ""column"": ""delivery_fee_other"",
+            ""default"": ""0"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""numeric"",
+            ""table"": ""stores"",
+            ""column"": ""free_delivery_over"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""stores"",
+            ""column"": ""delivery_origin_state"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""boolean"",
+            ""table"": ""stores"",
+            ""column"": ""is_verified"",
+            ""default"": ""false"",
+            ""nullable"": ""NO""
+        },
+        {
+            ""type"": ""timestamp with time zone"",
+            ""table"": ""stores"",
+            ""column"": ""verified_at"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""text"",
+            ""table"": ""stores"",
+            ""column"": ""verification_level"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        },
+        {
+            ""type"": ""integer"",
+            ""table"": ""stores"",
+            ""column"": ""founding_number"",
+            ""default"": null,
+            ""nullable"": ""YES""
+        }
+    ],
+    ""policies"": [
+        {
+            ""cmd"": ""SELECT"",
+            ""qual"": ""(auth.uid() = id)"",
+            ""roles"": [
+                ""authenticated""
+            ],
+            ""tablename"": ""profiles"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Users can view their own profile"",
+            ""schemaname"": ""public"",
+            ""with_check"": null
+        },
+        {
+            ""cmd"": ""UPDATE"",
+            ""qual"": ""(auth.uid() = id)"",
+            ""roles"": [
+                ""authenticated""
+            ],
+            ""tablename"": ""profiles"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Users can update their own profile"",
+            ""schemaname"": ""public"",
+            ""with_check"": ""(auth.uid() = id)""
+        },
+        {
+            ""cmd"": ""INSERT"",
+            ""qual"": null,
+            ""roles"": [
+                ""authenticated""
+            ],
+            ""tablename"": ""profiles"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Users can insert their own profile"",
+            ""schemaname"": ""public"",
+            ""with_check"": ""(auth.uid() = id)""
+        },
+        {
+            ""cmd"": ""SELECT"",
+            ""qual"": ""(auth.uid() = user_id)"",
+            ""roles"": [
+                ""authenticated""
+            ],
+            ""tablename"": ""addresses"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Users can view their own addresses"",
+            ""schemaname"": ""public"",
+            ""with_check"": null
+        },
+        {
+            ""cmd"": ""INSERT"",
+            ""qual"": null,
+            ""roles"": [
+                ""authenticated""
+            ],
+            ""tablename"": ""addresses"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Users can create their own addresses"",
+            ""schemaname"": ""public"",
+            ""with_check"": ""(auth.uid() = user_id)""
+        },
+        {
+            ""cmd"": ""UPDATE"",
+            ""qual"": ""(auth.uid() = user_id)"",
+            ""roles"": [
+                ""authenticated""
+            ],
+            ""tablename"": ""addresses"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Users can update their own addresses"",
+            ""schemaname"": ""public"",
+            ""with_check"": ""(auth.uid() = user_id)""
+        },
+        {
+            ""cmd"": ""DELETE"",
+            ""qual"": ""(auth.uid() = user_id)"",
+            ""roles"": [
+                ""authenticated""
+            ],
+            ""tablename"": ""addresses"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Users can delete their own addresses"",
+            ""schemaname"": ""public"",
+            ""with_check"": null
+        },
+        {
+            ""cmd"": ""SELECT"",
+            ""qual"": ""(is_active = true)"",
+            ""roles"": [
+                ""public""
+            ],
+            ""tablename"": ""products"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Anyone can view active products"",
+            ""schemaname"": ""public"",
+            ""with_check"": null
+        },
+        {
+            ""cmd"": ""INSERT"",
+            ""qual"": null,
+            ""roles"": [
+                ""authenticated""
+            ],
+            ""tablename"": ""store_memberships"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Store owners can create memberships"",
+            ""schemaname"": ""public"",
+            ""with_check"": ""(EXISTS ( SELECT 1\n   FROM stores\n  WHERE ((stores.id = store_memberships.store_id) AND (stores.owner_id = ( SELECT auth.uid() AS uid)))))""
+        },
+        {
+            ""cmd"": ""SELECT"",
+            ""qual"": ""(auth.uid() = user_id)"",
+            ""roles"": [
+                ""authenticated""
+            ],
+            ""tablename"": ""orders"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Users can view their own orders"",
+            ""schemaname"": ""public"",
+            ""with_check"": null
+        },
+        {
+            ""cmd"": ""SELECT"",
+            ""qual"": ""(EXISTS ( SELECT 1\n   FROM orders\n  WHERE ((orders.id = order_items.order_id) AND (orders.user_id = auth.uid()))))"",
+            ""roles"": [
+                ""authenticated""
+            ],
+            ""tablename"": ""order_items"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Users can view their own order items"",
+            ""schemaname"": ""public"",
+            ""with_check"": null
+        },
+        {
+            ""cmd"": ""SELECT"",
+            ""qual"": ""(( SELECT auth.uid() AS uid) = owner_id)"",
+            ""roles"": [
+                ""authenticated""
+            ],
+            ""tablename"": ""stores"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Users can view their own stores"",
+            ""schemaname"": ""public"",
+            ""with_check"": null
+        },
+        {
+            ""cmd"": ""UPDATE"",
+            ""qual"": ""(( SELECT auth.uid() AS uid) = owner_id)"",
+            ""roles"": [
+                ""authenticated""
+            ],
+            ""tablename"": ""stores"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Users can update their own stores"",
+            ""schemaname"": ""public"",
+            ""with_check"": ""(( SELECT auth.uid() AS uid) = owner_id)""
+        },
+        {
+            ""cmd"": ""DELETE"",
+            ""qual"": ""(( SELECT auth.uid() AS uid) = owner_id)"",
+            ""roles"": [
+                ""authenticated""
+            ],
+            ""tablename"": ""stores"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Users can delete their own stores"",
+            ""schemaname"": ""public"",
+            ""with_check"": null
+        },
+        {
+            ""cmd"": ""SELECT"",
+            ""qual"": ""(( SELECT auth.uid() AS uid) = user_id)"",
+            ""roles"": [
+                ""authenticated""
+            ],
+            ""tablename"": ""store_memberships"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Users can view their own store memberships"",
+            ""schemaname"": ""public"",
+            ""with_check"": null
+        },
+        {
+            ""cmd"": ""SELECT"",
+            ""qual"": ""(bucket_id = 'product-images'::text)"",
+            ""roles"": [
+                ""authenticated""
+            ],
+            ""tablename"": ""objects"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Authenticated users can view product images 16wiy3a_0"",
+            ""schemaname"": ""storage"",
+            ""with_check"": null
+        },
+        {
+            ""cmd"": ""INSERT"",
+            ""qual"": null,
+            ""roles"": [
+                ""authenticated""
+            ],
+            ""tablename"": ""products"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Store members can create products"",
+            ""schemaname"": ""public"",
+            ""with_check"": ""(EXISTS ( SELECT 1\n   FROM store_memberships sm\n  WHERE ((sm.store_id = products.store_id) AND (sm.user_id = auth.uid()))))""
+        },
+        {
+            ""cmd"": ""UPDATE"",
+            ""qual"": ""(EXISTS ( SELECT 1\n   FROM store_memberships sm\n  WHERE ((sm.store_id = products.store_id) AND (sm.user_id = auth.uid()))))"",
+            ""roles"": [
+                ""authenticated""
+            ],
+            ""tablename"": ""products"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Store members can update products"",
+            ""schemaname"": ""public"",
+            ""with_check"": ""(EXISTS ( SELECT 1\n   FROM store_memberships sm\n  WHERE ((sm.store_id = products.store_id) AND (sm.user_id = auth.uid()))))""
+        },
+        {
+            ""cmd"": ""SELECT"",
+            ""qual"": ""(is_active = true)"",
+            ""roles"": [
+                ""anon"",
+                ""authenticated""
+            ],
+            ""tablename"": ""products"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Products are publicly viewable"",
+            ""schemaname"": ""public"",
+            ""with_check"": null
+        },
+        {
+            ""cmd"": ""SELECT"",
+            ""qual"": ""(is_active = true)"",
+            ""roles"": [
+                ""public""
+            ],
+            ""tablename"": ""stores"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Anyone can view active stores"",
+            ""schemaname"": ""public"",
+            ""with_check"": null
+        },
+        {
+            ""cmd"": ""SELECT"",
+            ""qual"": ""(EXISTS ( SELECT 1\n   FROM store_memberships sm\n  WHERE ((sm.store_id = orders.store_id) AND (sm.user_id = ( SELECT auth.uid() AS uid)))))"",
+            ""roles"": [
+                ""public""
+            ],
+            ""tablename"": ""orders"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Store members can view store orders"",
+            ""schemaname"": ""public"",
+            ""with_check"": null
+        },
+        {
+            ""cmd"": ""SELECT"",
+            ""qual"": ""(EXISTS ( SELECT 1\n   FROM (orders o\n     JOIN store_memberships sm ON ((sm.store_id = o.store_id)))\n  WHERE ((o.id = order_items.order_id) AND (sm.user_id = ( SELECT auth.uid() AS uid)))))"",
+            ""roles"": [
+                ""public""
+            ],
+            ""tablename"": ""order_items"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Store members can view store order items"",
+            ""schemaname"": ""public"",
+            ""with_check"": null
+        },
+        {
+            ""cmd"": ""UPDATE"",
+            ""qual"": ""(EXISTS ( SELECT 1\n   FROM store_memberships sm\n  WHERE ((sm.store_id = orders.store_id) AND (sm.user_id = ( SELECT auth.uid() AS uid)))))"",
+            ""roles"": [
+                ""public""
+            ],
+            ""tablename"": ""orders"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Store members can update store order status"",
+            ""schemaname"": ""public"",
+            ""with_check"": ""((EXISTS ( SELECT 1\n   FROM store_memberships sm\n  WHERE ((sm.store_id = orders.store_id) AND (sm.user_id = ( SELECT auth.uid() AS uid))))) AND ((payment_status = 'paid'::text) OR (status = ANY (ARRAY['pending'::text, 'cancelled'::text]))))""
+        },
+        {
+            ""cmd"": ""SELECT"",
+            ""qual"": ""(EXISTS ( SELECT 1\n   FROM store_memberships sm\n  WHERE ((sm.store_id = products.store_id) AND (sm.user_id = ( SELECT auth.uid() AS uid)))))"",
+            ""roles"": [
+                ""public""
+            ],
+            ""tablename"": ""products"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Store members can view their store products"",
+            ""schemaname"": ""public"",
+            ""with_check"": null
+        },
+        {
+            ""cmd"": ""SELECT"",
+            ""qual"": ""(EXISTS ( SELECT 1\n   FROM stores s\n  WHERE ((s.id = store_payout_accounts.store_id) AND (s.owner_id = ( SELECT auth.uid() AS uid)))))"",
+            ""roles"": [
+                ""public""
+            ],
+            ""tablename"": ""store_payout_accounts"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Store owners can view their payout account"",
+            ""schemaname"": ""public"",
+            ""with_check"": null
+        },
+        {
+            ""cmd"": ""DELETE"",
+            ""qual"": ""(EXISTS ( SELECT 1\n   FROM store_memberships sm\n  WHERE ((sm.store_id = products.store_id) AND (sm.user_id = ( SELECT auth.uid() AS uid)))))"",
+            ""roles"": [
+                ""public""
+            ],
+            ""tablename"": ""products"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Store members can delete products"",
+            ""schemaname"": ""public"",
+            ""with_check"": null
+        },
+        {
+            ""cmd"": ""INSERT"",
+            ""qual"": null,
+            ""roles"": [
+                ""authenticated""
+            ],
+            ""tablename"": ""objects"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Store members can upload product images"",
+            ""schemaname"": ""storage"",
+            ""with_check"": ""((bucket_id = 'product-images'::text) AND (EXISTS ( SELECT 1\n   FROM store_memberships sm\n  WHERE ((sm.user_id = ( SELECT auth.uid() AS uid)) AND ((sm.store_id)::text = (storage.foldername(objects.name))[1])))))""
+        },
+        {
+            ""cmd"": ""UPDATE"",
+            ""qual"": ""((bucket_id = 'product-images'::text) AND (EXISTS ( SELECT 1\n   FROM store_memberships sm\n  WHERE ((sm.user_id = ( SELECT auth.uid() AS uid)) AND ((sm.store_id)::text = (storage.foldername(objects.name))[1])))))"",
+            ""roles"": [
+                ""authenticated""
+            ],
+            ""tablename"": ""objects"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Store members can update product images"",
+            ""schemaname"": ""storage"",
+            ""with_check"": ""((bucket_id = 'product-images'::text) AND (EXISTS ( SELECT 1\n   FROM store_memberships sm\n  WHERE ((sm.user_id = ( SELECT auth.uid() AS uid)) AND ((sm.store_id)::text = (storage.foldername(objects.name))[1])))))""
+        },
+        {
+            ""cmd"": ""SELECT"",
+            ""qual"": ""(user_id = ( SELECT auth.uid() AS uid))"",
+            ""roles"": [
+                ""public""
+            ],
+            ""tablename"": ""seller_agreements"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Users can view their own seller agreements"",
+            ""schemaname"": ""public"",
+            ""with_check"": null
+        },
+        {
+            ""cmd"": ""DELETE"",
+            ""qual"": ""((bucket_id = 'product-images'::text) AND (EXISTS ( SELECT 1\n   FROM store_memberships sm\n  WHERE ((sm.user_id = ( SELECT auth.uid() AS uid)) AND ((sm.store_id)::text = (storage.foldername(objects.name))[1])))))"",
+            ""roles"": [
+                ""authenticated""
+            ],
+            ""tablename"": ""objects"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Store members can delete product images"",
+            ""schemaname"": ""storage"",
+            ""with_check"": null
+        },
+        {
+            ""cmd"": ""INSERT"",
+            ""qual"": null,
+            ""roles"": [
+                ""authenticated""
+            ],
+            ""tablename"": ""objects"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Store owners can upload store assets"",
+            ""schemaname"": ""storage"",
+            ""with_check"": ""((bucket_id = 'store-assets'::text) AND (EXISTS ( SELECT 1\n   FROM stores s\n  WHERE (((s.id)::text = (storage.foldername(objects.name))[1]) AND (s.owner_id = ( SELECT auth.uid() AS uid))))))""
+        },
+        {
+            ""cmd"": ""UPDATE"",
+            ""qual"": ""((bucket_id = 'store-assets'::text) AND (EXISTS ( SELECT 1\n   FROM stores s\n  WHERE (((s.id)::text = (storage.foldername(objects.name))[1]) AND (s.owner_id = ( SELECT auth.uid() AS uid))))))"",
+            ""roles"": [
+                ""authenticated""
+            ],
+            ""tablename"": ""objects"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Store owners can update store assets"",
+            ""schemaname"": ""storage"",
+            ""with_check"": ""((bucket_id = 'store-assets'::text) AND (EXISTS ( SELECT 1\n   FROM stores s\n  WHERE (((s.id)::text = (storage.foldername(objects.name))[1]) AND (s.owner_id = ( SELECT auth.uid() AS uid))))))""
+        },
+        {
+            ""cmd"": ""DELETE"",
+            ""qual"": ""((bucket_id = 'store-assets'::text) AND (EXISTS ( SELECT 1\n   FROM stores s\n  WHERE (((s.id)::text = (storage.foldername(objects.name))[1]) AND (s.owner_id = ( SELECT auth.uid() AS uid))))))"",
+            ""roles"": [
+                ""authenticated""
+            ],
+            ""tablename"": ""objects"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Store owners can delete store assets"",
+            ""schemaname"": ""storage"",
+            ""with_check"": null
+        },
+        {
+            ""cmd"": ""SELECT"",
+            ""qual"": ""(bucket_id = 'store-assets'::text)"",
+            ""roles"": [
+                ""public""
+            ],
+            ""tablename"": ""objects"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Anyone can view store assets"",
+            ""schemaname"": ""storage"",
+            ""with_check"": null
+        },
+        {
+            ""cmd"": ""SELECT"",
+            ""qual"": ""(EXISTS ( SELECT 1\n   FROM orders o\n  WHERE ((o.id = order_tracking_events.order_id) AND (o.user_id = ( SELECT auth.uid() AS uid)))))"",
+            ""roles"": [
+                ""public""
+            ],
+            ""tablename"": ""order_tracking_events"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Buyers can view tracking of their orders"",
+            ""schemaname"": ""public"",
+            ""with_check"": null
+        },
+        {
+            ""cmd"": ""SELECT"",
+            ""qual"": ""(EXISTS ( SELECT 1\n   FROM store_memberships sm\n  WHERE ((sm.store_id = order_tracking_events.store_id) AND (sm.user_id = ( SELECT auth.uid() AS uid)))))"",
+            ""roles"": [
+                ""public""
+            ],
+            ""tablename"": ""order_tracking_events"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Store members can view tracking of their store orders"",
+            ""schemaname"": ""public"",
+            ""with_check"": null
+        },
+        {
+            ""cmd"": ""SELECT"",
+            ""qual"": ""(EXISTS ( SELECT 1\n   FROM stores s\n  WHERE ((s.id = store_verifications.store_id) AND (s.owner_id = ( SELECT auth.uid() AS uid)))))"",
+            ""roles"": [
+                ""public""
+            ],
+            ""tablename"": ""store_verifications"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Owners can view their store verification"",
+            ""schemaname"": ""public"",
+            ""with_check"": null
+        },
+        {
+            ""cmd"": ""INSERT"",
+            ""qual"": null,
+            ""roles"": [
+                ""authenticated""
+            ],
+            ""tablename"": ""objects"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Store owners can upload verification documents"",
+            ""schemaname"": ""storage"",
+            ""with_check"": ""((bucket_id = 'verification-docs'::text) AND (EXISTS ( SELECT 1\n   FROM stores s\n  WHERE (((s.id)::text = (storage.foldername(objects.name))[1]) AND (s.owner_id = ( SELECT auth.uid() AS uid))))))""
+        },
+        {
+            ""cmd"": ""SELECT"",
+            ""qual"": ""((status = 'published'::text) AND (published_at <= now()))"",
+            ""roles"": [
+                ""public""
+            ],
+            ""tablename"": ""articles"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Anyone can read published articles"",
+            ""schemaname"": ""public"",
+            ""with_check"": null
+        },
+        {
+            ""cmd"": ""INSERT"",
+            ""qual"": null,
+            ""roles"": [
+                ""authenticated""
+            ],
+            ""tablename"": ""seller_agreements"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Users can record their own seller agreement"",
+            ""schemaname"": ""public"",
+            ""with_check"": ""(user_id = ( SELECT auth.uid() AS uid))""
+        },
+        {
+            ""cmd"": ""INSERT"",
+            ""qual"": null,
+            ""roles"": [
+                ""authenticated""
+            ],
+            ""tablename"": ""stores"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Sellers who agreed can create stores"",
+            ""schemaname"": ""public"",
+            ""with_check"": ""((( SELECT auth.uid() AS uid) = owner_id) AND (EXISTS ( SELECT 1\n   FROM seller_agreements a\n  WHERE (a.user_id = ( SELECT auth.uid() AS uid)))))""
+        },
+        {
+            ""cmd"": ""SELECT"",
+            ""qual"": ""true"",
+            ""roles"": [
+                ""public""
+            ],
+            ""tablename"": ""site_settings"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Anyone can read site settings"",
+            ""schemaname"": ""public"",
+            ""with_check"": null
+        },
+        {
+            ""cmd"": ""SELECT"",
+            ""qual"": ""is_published"",
+            ""roles"": [
+                ""anon"",
+                ""authenticated""
+            ],
+            ""tablename"": ""partners"",
+            ""permissive"": ""PERMISSIVE"",
+            ""policyname"": ""Anyone can read published partners"",
+            ""schemaname"": ""public"",
+            ""with_check"": null
+        }
+    ],
+    ""triggers"": [
+        ""CREATE TRIGGER update_objects_updated_at BEFORE UPDATE ON storage.objects FOR EACH ROW EXECUTE FUNCTION storage.update_updated_at_column()"",
+        ""CREATE TRIGGER enforce_bucket_name_length_trigger BEFORE INSERT OR UPDATE OF name ON storage.buckets FOR EACH ROW EXECUTE FUNCTION storage.enforce_bucket_name_length()"",
+        ""CREATE TRIGGER protect_buckets_delete BEFORE DELETE ON storage.buckets FOR EACH STATEMENT EXECUTE FUNCTION storage.protect_delete()"",
+        ""CREATE TRIGGER protect_objects_delete BEFORE DELETE ON storage.objects FOR EACH STATEMENT EXECUTE FUNCTION storage.protect_delete()"",
+        ""CREATE TRIGGER tr_check_filters BEFORE INSERT OR UPDATE ON realtime.subscription FOR EACH ROW EXECUTE FUNCTION realtime.subscription_check_filters()"",
+        ""CREATE TRIGGER protect_bucket_control_insert BEFORE INSERT ON storage.buckets FOR EACH ROW EXECUTE FUNCTION storage.protect_bucket_control_columns('service_role')"",
+        ""CREATE TRIGGER protect_bucket_control_update BEFORE UPDATE OF lifecycle_configuration, lifecycle_configuration_generation ON storage.buckets FOR EACH ROW EXECUTE FUNCTION storage.protect_bucket_control_columns()"",
+        ""CREATE TRIGGER protect_bucket_control_update_role AFTER UPDATE OF lifecycle_configuration, lifecycle_configuration_generation ON storage.buckets FOR EACH ROW EXECUTE FUNCTION storage.enforce_bucket_lifecycle_service_role('service_role')"",
+        ""CREATE TRIGGER on_auth_user_created AFTER INSERT ON auth.users FOR EACH ROW EXECUTE FUNCTION handle_new_user()"",
+        ""CREATE TRIGGER store_payout_accounts_sync AFTER INSERT OR DELETE OR UPDATE ON public.store_payout_accounts FOR EACH ROW EXECUTE FUNCTION sync_store_payouts_ready()"",
+        ""CREATE TRIGGER enforce_versioning_status_transition BEFORE UPDATE OF versioning_status ON storage.buckets FOR EACH ROW EXECUTE FUNCTION storage.enforce_versioning_status_transition()"",
+        ""CREATE TRIGGER protect_active_lifecycle_states BEFORE DELETE ON storage.buckets FOR EACH ROW EXECUTE FUNCTION storage.protect_active_lifecycle_states()"",
+        ""CREATE TRIGGER wake_lifecycle_on_versioning_enable AFTER UPDATE OF versioning_status ON storage.buckets FOR EACH ROW WHEN ((new.lifecycle_configuration IS NOT NULL)) EXECUTE FUNCTION storage.wake_lifecycle_state()"",
+        ""CREATE TRIGGER wake_lifecycle_on_policy_write AFTER INSERT OR UPDATE OF lifecycle_configuration_generation ON storage.buckets FOR EACH ROW EXECUTE FUNCTION storage.wake_lifecycle_state()""
+    ],
+    ""functions"": [
+        ""CREATE OR REPLACE FUNCTION public.grant_founding_store(p_store_id uuid)\n RETURNS integer\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\r\ndeclare\r\n  v_number integer;\r\nbegin\r\n  perform pg_advisory_xact_lock(50505);\r\n\r\n  if not exists (select 1 from public.stores where id = p_store_id) then\r\n    raise exception 'store_not_found';\r\n  end if;\r\n\r\n  if exists (\r\n    select 1 from public.stores\r\n    where id = p_store_id and founding_number is not null\r\n  ) then\r\n    raise exception 'already_founding';\r\n  end if;\r\n\r\n  select n into v_number\r\n  from generate_series(1, 50) as n\r\n  where not exists (\r\n    select 1 from public.stores s where s.founding_number = n\r\n  )\r\n  order by n\r\n  limit 1;\r\n\r\n  if v_number is null then\r\n    raise exception 'founding_full';\r\n  end if;\r\n\r\n  update public.stores set founding_number = v_number where id = p_store_id;\r\n\r\n  return v_number;\r\nend;\r\n$function$\n"",
+        ""CREATE OR REPLACE FUNCTION public.handle_new_user()\n RETURNS trigger\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\r\nbegin\r\n  insert into public.profiles (id, full_name)\r\n  values (\r\n    new.id,\r\n    new.raw_user_meta_data ->> 'full_name'\r\n  );\r\n\r\n  return new;\r\nend;\r\n$function$\n"",
+        ""CREATE OR REPLACE FUNCTION public.sync_store_payouts_ready()\n RETURNS trigger\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\r\nbegin\r\n  if tg_op = 'DELETE' then\r\n    update public.stores set payouts_ready = false where id = old.store_id;\r\n    return old;\r\n  else\r\n    update public.stores set payouts_ready = true where id = new.store_id;\r\n    return new;\r\n  end if;\r\nend;\r\n$function$\n""
+    ],
+    ""constraints"": [
+        {
+            ""rule"": ""UNIQUE (payment_reference)"",
+            ""table"": ""orders""
+        },
+        {
+            ""rule"": ""FOREIGN KEY (user_id) REFERENCES auth.users(id) ON DELETE SET NULL"",
+            ""table"": ""orders""
+        },
+        {
+            ""rule"": ""FOREIGN KEY (store_id) REFERENCES stores(id) ON DELETE SET NULL"",
+            ""table"": ""orders""
+        },
+        {
+            ""rule"": ""PRIMARY KEY (id)"",
+            ""table"": ""profiles""
+        },
+        {
+            ""rule"": ""FOREIGN KEY (id) REFERENCES auth.users(id) ON DELETE CASCADE"",
+            ""table"": ""profiles""
+        },
+        {
+            ""rule"": ""PRIMARY KEY (id)"",
+            ""table"": ""addresses""
+        },
+        {
+            ""rule"": ""FOREIGN KEY (user_id) REFERENCES auth.users(id) ON DELETE CASCADE"",
+            ""table"": ""addresses""
+        },
+        {
+            ""rule"": ""PRIMARY KEY (id)"",
+            ""table"": ""products""
+        },
+        {
+            ""rule"": ""UNIQUE (slug)"",
+            ""table"": ""products""
+        },
+        {
+            ""rule"": ""PRIMARY KEY (id)"",
+            ""table"": ""stores""
+        },
+        {
+            ""rule"": ""UNIQUE (slug)"",
+            ""table"": ""stores""
+        },
+        {
+            ""rule"": ""FOREIGN KEY (owner_id) REFERENCES auth.users(id) ON DELETE CASCADE"",
+            ""table"": ""stores""
+        },
+        {
+            ""rule"": ""CHECK ((role = ANY (ARRAY['owner'::text, 'admin'::text, 'manager'::text, 'staff'::text])))"",
+            ""table"": ""store_memberships""
+        },
+        {
+            ""rule"": ""PRIMARY KEY (id)"",
+            ""table"": ""store_memberships""
+        },
+        {
+            ""rule"": ""UNIQUE (store_id, user_id)"",
+            ""table"": ""store_memberships""
+        },
+        {
+            ""rule"": ""FOREIGN KEY (store_id) REFERENCES stores(id) ON DELETE CASCADE"",
+            ""table"": ""store_memberships""
+        },
+        {
+            ""rule"": ""FOREIGN KEY (user_id) REFERENCES auth.users(id) ON DELETE CASCADE"",
+            ""table"": ""store_memberships""
+        },
+        {
+            ""rule"": ""FOREIGN KEY (store_id) REFERENCES stores(id) ON DELETE CASCADE"",
+            ""table"": ""products""
+        },
+        {
+            ""rule"": ""CHECK ((status = ANY (ARRAY['pending'::text, 'paid'::text, 'processing'::text, 'shipped'::text, 'delivered'::text, 'cancelled'::text])))"",
+            ""table"": ""orders""
+        },
+        {
+            ""rule"": ""CHECK ((payment_status = ANY (ARRAY['unpaid'::text, 'paid'::text, 'failed'::text, 'refunded'::text])))"",
+            ""table"": ""orders""
+        },
+        {
+            ""rule"": ""PRIMARY KEY (id)"",
+            ""table"": ""orders""
+        },
+        {
+            ""rule"": ""CHECK ((quantity > 0))"",
+            ""table"": ""order_items""
+        },
+        {
+            ""rule"": ""PRIMARY KEY (id)"",
+            ""table"": ""order_items""
+        },
+        {
+            ""rule"": ""FOREIGN KEY (order_id) REFERENCES orders(id) ON DELETE CASCADE"",
+            ""table"": ""order_items""
+        },
+        {
+            ""rule"": ""FOREIGN KEY (product_id) REFERENCES products(id) ON DELETE SET NULL"",
+            ""table"": ""order_items""
+        },
+        {
+            ""rule"": ""CHECK ((amount >= (0)::numeric))"",
+            ""table"": ""payments""
+        },
+        {
+            ""rule"": ""CHECK ((status = ANY (ARRAY['pending'::text, 'processing'::text, 'paid'::text, 'failed'::text, 'abandoned'::text, 'reversed'::text, 'refunded'::text])))"",
+            ""table"": ""payments""
+        },
+        {
+            ""rule"": ""PRIMARY KEY (id)"",
+            ""table"": ""payments""
+        },
+        {
+            ""rule"": ""UNIQUE (provider_reference)"",
+            ""table"": ""payments""
+        },
+        {
+            ""rule"": ""UNIQUE (receipt_number)"",
+            ""table"": ""payments""
+        },
+        {
+            ""rule"": ""FOREIGN KEY (order_id) REFERENCES orders(id) ON DELETE CASCADE"",
+            ""table"": ""payments""
+        },
+        {
+            ""rule"": ""PRIMARY KEY (store_id)"",
+            ""table"": ""store_payout_accounts""
+        },
+        {
+            ""rule"": ""FOREIGN KEY (store_id) REFERENCES stores(id) ON DELETE CASCADE"",
+            ""table"": ""store_payout_accounts""
+        },
+        {
+            ""rule"": ""CHECK (((stock_quantity IS NULL) OR (stock_quantity >= 0)))"",
+            ""table"": ""products""
+        },
+        {
+            ""rule"": ""CHECK (((delivery_fee >= (0)::numeric) AND (delivery_fee <= (1000000)::numeric)))"",
+            ""table"": ""stores""
+        },
+        {
+            ""rule"": ""CHECK (((delivery_fee_other >= (0)::numeric) AND (delivery_fee_other <= (1000000)::numeric)))"",
+            ""table"": ""stores""
+        },
+        {
+            ""rule"": ""CHECK (((free_delivery_over IS NULL) OR (free_delivery_over > (0)::numeric)))"",
+            ""table"": ""stores""
+        },
+        {
+            ""rule"": ""CHECK ((event_type = ANY (ARRAY['shipped'::text, 'in_transit'::text, 'out_for_delivery'::text, 'delivered'::text])))"",
+            ""table"": ""order_tracking_events""
+        },
+        {
+            ""rule"": ""PRIMARY KEY (id)"",
+            ""table"": ""order_tracking_events""
+        },
+        {
+            ""rule"": ""FOREIGN KEY (order_id) REFERENCES orders(id) ON DELETE CASCADE"",
+            ""table"": ""order_tracking_events""
+        },
+        {
+            ""rule"": ""FOREIGN KEY (store_id) REFERENCES stores(id) ON DELETE CASCADE"",
+            ""table"": ""order_tracking_events""
+        },
+        {
+            ""rule"": ""CHECK ((email = lower(email)))"",
+            ""table"": ""admin_emails""
+        },
+        {
+            ""rule"": ""PRIMARY KEY (email)"",
+            ""table"": ""admin_emails""
+        },
+        {
+            ""rule"": ""CHECK ((status = ANY (ARRAY['pending'::text, 'approved'::text, 'rejected'::text])))"",
+            ""table"": ""store_verifications""
+        },
+        {
+            ""rule"": ""CHECK ((id_type = ANY (ARRAY['nin'::text, 'drivers_license'::text, 'passport'::text, 'voters_card'::text])))"",
+            ""table"": ""store_verifications""
+        },
+        {
+            ""rule"": ""PRIMARY KEY (id)"",
+            ""table"": ""store_verifications""
+        },
+        {
+            ""rule"": ""FOREIGN KEY (store_id) REFERENCES stores(id) ON DELETE CASCADE"",
+            ""table"": ""store_verifications""
+        },
+        {
+            ""rule"": ""CHECK ((category = ANY (ARRAY['sellers'::text, 'buyers'::text, 'stories'::text, 'updates'::text])))"",
+            ""table"": ""articles""
+        },
+        {
+            ""rule"": ""CHECK ((status = ANY (ARRAY['draft'::text, 'published'::text])))"",
+            ""table"": ""articles""
+        },
+        {
+            ""rule"": ""PRIMARY KEY (id)"",
+            ""table"": ""articles""
+        },
+        {
+            ""rule"": ""UNIQUE (slug)"",
+            ""table"": ""articles""
+        },
+        {
+            ""rule"": ""PRIMARY KEY (user_id, version)"",
+            ""table"": ""seller_agreements""
+        },
+        {
+            ""rule"": ""FOREIGN KEY (user_id) REFERENCES auth.users(id) ON DELETE CASCADE"",
+            ""table"": ""seller_agreements""
+        },
+        {
+            ""rule"": ""CHECK ((verification_level = ANY (ARRAY['identity'::text, 'business'::text])))"",
+            ""table"": ""stores""
+        },
+        {
+            ""rule"": ""CHECK ((approved_level = ANY (ARRAY['identity'::text, 'business'::text])))"",
+            ""table"": ""store_verifications""
+        },
+        {
+            ""rule"": ""PRIMARY KEY (key)"",
+            ""table"": ""site_settings""
+        },
+        {
+            ""rule"": ""UNIQUE (founding_number)"",
+            ""table"": ""stores""
+        },
+        {
+            ""rule"": ""CHECK (((founding_number >= 1) AND (founding_number <= 50)))"",
+            ""table"": ""stores""
+        },
+        {
+            ""rule"": ""CHECK ((email = lower(email)))"",
+            ""table"": ""newsletter_subscribers""
+        },
+        {
+            ""rule"": ""PRIMARY KEY (id)"",
+            ""table"": ""newsletter_subscribers""
+        },
+        {
+            ""rule"": ""UNIQUE (email)"",
+            ""table"": ""newsletter_subscribers""
+        },
+        {
+            ""rule"": ""PRIMARY KEY (id)"",
+            ""table"": ""partners""
+        },
+        {
+            ""rule"": ""UNIQUE (slug)"",
+            ""table"": ""partners""
+        }
+    ],
+    ""row_security"": [
+        {
+            ""table"": ""store_verifications"",
+            ""enabled"": true
+        },
+        {
+            ""table"": ""order_tracking_events"",
+            ""enabled"": true
+        },
+        {
+            ""table"": ""profiles"",
+            ""enabled"": true
+        },
+        {
+            ""table"": ""addresses"",
+            ""enabled"": true
+        },
+        {
+            ""table"": ""products"",
+            ""enabled"": true
+        },
+        {
+            ""table"": ""orders"",
+            ""enabled"": true
+        },
+        {
+            ""table"": ""store_memberships"",
+            ""enabled"": true
+        },
+        {
+            ""table"": ""order_items"",
+            ""enabled"": true
+        },
+        {
+            ""table"": ""stores"",
+            ""enabled"": true
+        },
+        {
+            ""table"": ""payments"",
+            ""enabled"": true
+        },
+        {
+            ""table"": ""store_payout_accounts"",
+            ""enabled"": true
+        },
+        {
+            ""table"": ""admin_emails"",
+            ""enabled"": true
+        },
+        {
+            ""table"": ""articles"",
+            ""enabled"": true
+        },
+        {
+            ""table"": ""seller_agreements"",
+            ""enabled"": true
+        },
+        {
+            ""table"": ""site_settings"",
+            ""enabled"": true
+        },
+        {
+            ""table"": ""newsletter_subscribers"",
+            ""enabled"": true
+        },
+        {
+            ""table"": ""partners"",
+            ""enabled"": true
+        }
+    ]
+}"

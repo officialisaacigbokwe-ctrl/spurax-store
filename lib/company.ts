@@ -12,7 +12,7 @@ export const COMPANY = {
   // e.g. "12 Example Street, Ikeja, Lagos, Nigeria". Leave "" to hide it.
   registeredAddress: "",
 
-  supportEmail: "spurax.store@gmail.com",
+  supportEmail: "support@spurax.xyz",
   supportPhone: "", // e.g. "+234 800 000 0000". Leave "" to hide it.
   supportHours: "Monday to Saturday, 9am to 6pm (WAT)",
 
